@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ali Mehdi Abro — Software Engineering student focused on cybersecurity. Portfolio and contact.">
+    <link rel="stylesheet" href="style.css">
+    <title>Ali Mehdi Abro — Portfolio</title>
+    
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand-wrap">
+                <h1 class="brand">Ali Mehdi Abro</h1>
+                <p class="tag">Software Engineering • Cybersecurity</p>
+            </div>
+
+            <!-- Mobile menu toggle (checkbox hack) -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+            <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+                <span></span>
+            </label>
+
+            <nav class="site-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#resume">Skills</a></li>
+                    <li><a href="#certs">Certs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <h2 class="hero-title">Hi — I'm Ali. I hunt threats and build secure systems.</h2>
+                    <p class="lead">Security-focused Software Engineering student with hands-on experience in Wazuh, Wireshark, Nmap and log monitoring. I enjoy threat hunting, incident triage and building reliable tooling.</p>
+
+                    <div class="hero-ctas">
+                        <a class="btn" href="#contact">Contact me</a>
+                        <a class="btn btn-ghost" href="#projects">View projects</a>
+                    </div>
+
+                    <p class="contact-links small">
+                        <a href="mailto:aliabro626@gmail.com">aliabro626@gmail.com</a>
+                        <span aria-hidden="true">•</span>
+                        <a href="tel:+923131588717">+92 313 1588717</a>
+                        <span aria-hidden="true">•</span>
+                        <a href="https://www.linkedin.com/in/alimehdiabro/" target="_blank" rel="noopener">LinkedIn</a>
+                    </p>
+                </div>
+
+                <!-- Photo placeholder (replace profile.jpg when you have it) -->
+                <div class="photo" role="img" aria-label="Profile photo">
+                    <img src="profile_image.png" alt="Ali Mehdi Abro" class="profile-photo"/>
+                    <div class="photo-fallback">AM</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container projects">
+            <h3>Selected Projects</h3>
+            <p class="muted">Small, focused projects relevant to security and tooling.</p>
+            <div class="projects-grid">
+                <article class="card">
+                    <h4>Wazuh Rule Pack</h4>
+                    <p>Custom detection rules and parsers for Windows & Linux hosts to improve alert fidelity in Wazuh SIEM.</p>
+                    <p class="tag-list"><span>Wazuh</span><span>Rules</span><span>Yara</span></p>
+                </article>
+                <article class="card">
+                    <h4>Network Scanner Toolkit</h4>
+                    <p>Collection of scripts wrapping Nmap & Tshark to automate reconnaissance and traffic capture workflows.</p>
+                    <p class="tag-list"><span>Nmap</span><span>Python</span><span>Wireshark</span></p>
+                </article>
+                <article class="card">
+                    <h4>Log Parsing Helpers</h4>
+                    <p>Small utilities to normalize and parse varied log formats for ingestion into SIEM pipelines.</p>
+                    <p class="tag-list"><span>Parsing</span><span>Regex</span><span>SIEM</span></p>
+                </article>
+            </div>
+        </section>
+
+        <section id="resume" class="container resume">
+            <h3>Skills</h3>
+            <p class="muted">Practical skills and tools I use regularly.</p>
+            <div class="skills">
+                <div class="skill"><div class="skill-label">Wazuh / SIEM</div><div class="skill-bar"><div class="skill-fill" style="--pct:88%"></div></div></div>
+                <div class="skill"><div class="skill-label">Network Analysis (Wireshark, Nmap)</div><div class="skill-bar"><div class="skill-fill" style="--pct:82%"></div></div></div>
+                <div class="skill"><div class="skill-label">Python & Scripting</div><div class="skill-bar"><div class="skill-fill" style="--pct:72%"></div></div></div>
+                <div class="skill"><div class="skill-label">Linux (CLI & Tools)</div><div class="skill-bar"><div class="skill-fill" style="--pct:78%"></div></div></div>
+            </div>
+
+            <h4 style="margin-top:18px">Experience</h4>
+            <p class="muted">Familiar with SIEM deployments, log pipelines, basic incident response, and network traffic analysis. Comfortable working on Linux and Windows environments.</p>
+        </section>
+
+        <section id="certs" class="container certs">
+            <h3>Certifications & Training</h3>
+            <ul>
+                <li>Google Cybersecurity Professional Certificate — Google (Dec 2024)</li>
+                <li>Cyber Security Fundamentals — Udemy (Jul 2024)</li>
+                <li>Linux Administration Basics — Tech Hierarchy (Jul 2024)</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h3>Contact</h3>
+            <p class="muted">Send a quick message or email me directly. I typically respond within a few business days.</p>
+
+            <form class="contact-form" action="#" method="post" aria-label="Contact form">
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@domain.com" required>
+                </div>
+                <div class="form-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+                </div>
+                <div class="form-row form-actions">
+                    <button type="submit" class="btn">Send message</button>
+                    <a class="btn btn-ghost" href="mailto:aliabro626@gmail.com">Email me</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year">2025</span> Ali Mehdi Abro — <a href="mailto:aliabro626@gmail.com">aliabro626@gmail.com</a></p>
+            <p class="muted small">Built with HTML & CSS • Mobile-first • Minimal</p>
+        </div>
+    </footer>
+
+    <script>
+    // Small progressive enhancement: set current year
+    (function(){var y=new Date().getFullYear();var e=document.getElementById('year'); if(e) e.textContent=y;} )();
+    </script>
+</body>
+</html>
